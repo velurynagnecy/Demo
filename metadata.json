@@ -1,0 +1,6 @@
+{
+  "name": "TS Grand Hotel Puducherry",
+  "description": "Luxury boutique hotel in Puducherry offering modern comfort, elegant rooms, private parking, and proximity to White Town and Rock Beach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
